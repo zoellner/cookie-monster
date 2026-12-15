@@ -38,6 +38,7 @@ The extension has no build step and no dependencies. `extension/` is the unpacke
 The following secrets need to be configured in GitHub repository settings:
 
 - `CHROME_EXTENSION_ID` - Your Chrome Web Store extension ID
+- `CHROME_PUBLISHER_ID` - Publisher ID (Developer Dashboard → Publisher → Settings)
 - `CHROME_CLIENT_ID` - OAuth 2.0 Client ID
 - `CHROME_CLIENT_SECRET` - OAuth 2.0 Client Secret
 - `CHROME_REFRESH_TOKEN` - OAuth refresh token
